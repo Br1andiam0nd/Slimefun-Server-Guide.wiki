@@ -4,6 +4,6 @@ I hope that anyone reading this is looking for a way to learn Slimefun mod and g
 
 [armor](https://github.com/Br1andiam0nd/helper_hal/wiki/)     it has many different armor like your cactus armor with thorns III or gilded armor with its high prot VIII.
 
-[Magic_gadgets]     the magic gadgets has a wild diversity of weapons that can do special attacks but are costly and are usually made at the magic workbench.
+[Magic_gadgets](https://github.com/Br1andiam0nd/helper_hal/wiki/Magic-Gadgets)     the magic gadgets has a wild diversity of weapons that can do special attacks but are costly and are usually made at the magic workbench.
 
 [simple_machines]     
