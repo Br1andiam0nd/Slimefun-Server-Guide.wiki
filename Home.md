@@ -4,8 +4,8 @@ I hope that anyone reading this is looking for a way to learn Slimefun mod and g
 
 [armor](https://github.com/Br1andiam0nd/helper_hal/wiki/armor)     it has many different armor like your cactus armor with thorns III or gilded armor with its high prot VIII.
 
-[Magic_gadgets](https://github.com/Br1andiam0nd/helper_hal/wiki/Magic-Gadgets)     the magic gadgets has a wild diversity of weapons that can do special attacks but are costly and are usually made at the magic workbench.
+[Magic gadgets](https://github.com/Br1andiam0nd/helper_hal/wiki/Magic-Gadgets)     the magic gadgets has a wild diversity of weapons that can do special attacks but are costly and are usually made at the magic workbench.
 
-[simple_machines](https://github.com/Br1andiam0nd/helper_hal/wiki/simple-Machines)     Simple machines are what it says, simple. You won't need to much resources to make them and you'll want to make them early game.
+[simple machines](https://github.com/Br1andiam0nd/helper_hal/wiki/simple-Machines)     Simple machines are what it says, simple. You won't need to much resources to make them and you'll want to make them early game.
 
 [Lucky Blocks](https://github.com/Br1andiam0nd/helper_hal/wiki/Lucky-Blocks)     These little blocks of crazy are like your normal luck blocks, but __crazzier__. they have random drops and they are awarded by doing achievements.
