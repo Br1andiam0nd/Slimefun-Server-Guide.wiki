@@ -1,4 +1,4 @@
-                                                 Welcome to the helping Hals wiki
+              Welcome to the helping Hals wiki
 
 I hope that anyone reading this is looking for a way to learn Slimefun mod and get better at creating armor and other items that this interesting mod has. here are our links to the different types of items in Slimefun.
 
