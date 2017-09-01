@@ -4,4 +4,4 @@
 
 [very lucky block]()
 
-[pandoras box]()
+[pandoras box](https://github.com/Br1andiam0nd/helper_hal/wiki/Pandora's-Box)
