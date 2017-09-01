@@ -1,6 +1,6 @@
                                      Slimefun Wiki
 
-I hope that anyone reading this is looking for a way to learn Slimefun mod and get better at creating armor and other items that this interesting mod has. Is you got any questions be sure to ask them in the [issues](). I hope that if any of you are wanting to do a modded lets play and want to know a bit more about it then just the name,or you just want to learn more about it, then this wiki is good for you! 
+I hope that anyone reading this is looking for a way to learn Slimefun mod and get better at creating armor and other items that this interesting mod has. Is you got any questions be sure to ask them in the [issues](https://github.com/Br1andiam0nd/helper_hal/issues). I hope that if any of you are wanting to do a modded lets play and want to know a bit more about it then just the name,or you just want to learn more about it, then this wiki is good for you! 
 
 [armor](https://github.com/Br1andiam0nd/helper_hal/wiki/armor)     it has many different armor like your cactus armor with thorns III or gilded armor with its high prot VIII.
 
