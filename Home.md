@@ -2,7 +2,7 @@
 
 I hope that anyone reading this is looking for a way to learn Slimefun mod and get better at creating armor and other items that this interesting mod has. here are our links to the different types of items in Slimefun.
 
-[armor] (https://github.com/Br1andiam0nd/helper_hal/wiki/Armor)     it has many different armor like your cactus armor with thorns III or gilded armor with its high prot VIII.
+[armor] [https://github.com/Br1andiam0nd/helper_hal/wiki/Armor]     it has many different armor like your cactus armor with thorns III or gilded armor with its high prot VIII.
 
 [Magic_gadgets]     the magic gadgets has a wild diversity of weapons that can do special attacks but are costly and are usually made at the magic workbench.
 
