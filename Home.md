@@ -1,6 +1,6 @@
                                      Slimefun Wiki
 
-I hope that anyone reading this is looking for a way to learn Slimefun mod and get better at creating armor and other items that this interesting mod has. here are our links to the different types of items in Slimefun.
+I hope that anyone reading this is looking for a way to learn Slimefun mod and get better at creating armor and other items that this interesting mod has. Is you got any questions be sure to ask them in the [issues](). I hope that if any of you wanting to do a modded lets play and want to know a bit more about it then just going in blind, this will help! 
 
 [armor](https://github.com/Br1andiam0nd/helper_hal/wiki/armor)     it has many different armor like your cactus armor with thorns III or gilded armor with its high prot VIII.
 
@@ -8,4 +8,4 @@ I hope that anyone reading this is looking for a way to learn Slimefun mod and g
 
 [simple_machines](https://github.com/Br1andiam0nd/helper_hal/wiki/simple-Machines)     Simple machines are what it says, simple. You won't need to much resources to make them and you'll want to make them early game.
 
-[Lucky Blocks]()     These little blocks of crazy are like your normal luck blocks, but __crazzier__.
+[Lucky Blocks]()     These little blocks of crazy are like your normal luck blocks, but __crazzier__. they have random drops and they are awarded by doing achievements.
