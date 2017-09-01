@@ -1,4 +1,4 @@
-[home](https://github.com/Br1andiam0nd/helper_hal/wiki/simple-Machines)
+[home](https://github.com/Br1andiam0nd/helper_hal/wiki)
 
 [armor](https://github.com/Br1andiam0nd/helper_hal/wiki/armor)
 
