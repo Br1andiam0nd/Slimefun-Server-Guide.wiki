@@ -9,3 +9,5 @@ I hope that anyone reading this is looking for a way to learn Slimefun mod and g
 [simple machines](https://github.com/Br1andiam0nd/helper_hal/wiki/simple-Machines)     Simple machines are what it says, simple. You won't need to much resources to make them and you'll want to make them early game.
 
 [Lucky Blocks](https://github.com/Br1andiam0nd/helper_hal/wiki/Lucky-Blocks)     These little blocks of crazy are like your normal luck blocks, but __crazzier__. they have random drops and they are awarded by doing achievements.
+
+[Items](https://github.com/Br1andiam0nd/helper_hal/wiki/items)     Items are your key point to making other items. You would want to get started on most of these but just watch out, the can be costly.
