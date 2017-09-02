@@ -1,1 +1,1 @@
-__[Back](https://github.com/Br1andiam0nd/helper_hal/wiki/Lucky-Block)__ _ a helpful thing to do is remember to open it near your home, but not on it, so you can do /home for a quick getaway. and also remember that if mobs come after you, build a nerd pole so they can't hit you.
+__[Back](https://github.com/Br1andiam0nd/helper_hal/wiki/Lucky-Blocks)__ _ a helpful thing to do is remember to open it near your home, but not on it, so you can do /home for a quick getaway. and also remember that if mobs come after you, build a nerd pole so they can't hit you.
