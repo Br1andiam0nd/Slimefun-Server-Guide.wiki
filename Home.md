@@ -1,13 +1,13 @@
                                      Slimefun Wiki
 
-I hope that anyone reading this is looking for a way to learn Slimefun mod and get better at creating armor and other items that this interesting mod has. Is you got any questions be sure to ask them in the [issues](https://github.com/Br1andiam0nd/helper_hal/issues). I hope that if any of you are wanting to do a modded lets play and want to know a bit more about it then just the name,or you just want to learn more about it, then this wiki is good for you! 
+I hope that anyone reading this is looking for a way to learn about the Slimefun mod and improve at creating armor and other items included in this interesting mod. If you have any questions be sure to ask me in the [issues](https://github.com/Br1andiam0nd/helper_hal/issues). I hope that if any of you want to do a modded survival series and want to know a bit more about the Slimefun mod then this wiki will help you become a master survivor! 
 
-[armor](https://github.com/Br1andiam0nd/helper_hal/wiki/armor)     it has many different armor like your cactus armor with thorns III or gilded armor with its high prot VIII.
+[Armor](https://github.com/Br1andiam0nd/helper_hal/wiki/armor) : it has many different armor types like cactus armor with thorns III or gilded armor with protection VIII.
 
-[Magic gadgets](https://github.com/Br1andiam0nd/helper_hal/wiki/Magic-Gadgets)     the magic gadgets has a wild diversity of weapons that can do special attacks but are costly and are usually made at the magic workbench.
+[Magic Gadgets](https://github.com/Br1andiam0nd/helper_hal/wiki/Magic-Gadgets) : magic gadgets are a wild diversity of weapons that can do special attacks but are expensive and are usually made at the Magic Workbench.
 
-[simple machines](https://github.com/Br1andiam0nd/helper_hal/wiki/simple-Machines)     Simple machines are what it says, simple. You won't need to much resources to make them and you'll want to make them early game.
+[Simple Machines](https://github.com/Br1andiam0nd/helper_hal/wiki/simple-Machines) : Simple machines are, obviously, simple. You won't need many resources to make them and you'll want to make them early in the game.
 
-[Lucky Blocks](https://github.com/Br1andiam0nd/helper_hal/wiki/Lucky-Blocks)     These little blocks of crazy are like your normal luck blocks, but __crazzier__. they have random drops and they are awarded by doing achievements.
+[Lucky Blocks](https://github.com/Br1andiam0nd/helper_hal/wiki/Lucky-Blocks) : These crazy little blocks have random drops and they are awarded by completing achievements.
 
-[Items](https://github.com/Br1andiam0nd/helper_hal/wiki/items)     Items are your key point to making other items. You would want to get started on most of these but just watch out, the can be costly.
+[Items](https://github.com/Br1andiam0nd/helper_hal/wiki/items) : Items are necessary in making other items. You want to get an early start on obtaining most of these but they can be expensive.
