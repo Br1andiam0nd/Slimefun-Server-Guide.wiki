@@ -1,8 +1,8 @@
-                 __ [Wiki Editors] __
+                __ [Wiki Editors] __
 
 __ mcsoccerbiz __
 
-![](http://www.minecraftskins.com/thumbnails/green-lightning-2-11069771.png)
+![](http://www.minecraftskins.com/3D/bigcombine/skin_20150321015408197713both.png)
 
 __ Br1andiam0nd __
 
