@@ -8,4 +8,4 @@
 
 [Lucky Blocks](https://github.com/Br1andiam0nd/helper_hal/wiki/Lucky-Blocks)
 
-[items](https://github.com/Br1andiam0nd/helper_hal/wiki/items)
+[Items](https://github.com/Br1andiam0nd/helper_hal/wiki/items)
