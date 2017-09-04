@@ -1,5 +1,7 @@
 __[Back](https://github.com/Br1andiam0nd/helper_hal/wiki)__ 
 
+![](https://media-curse.cursecdn.com/attachments/167/931/ce2a4ccbb38ffc5092221bff9b78db6f.png)
+
 [Lucky Block](https://github.com/Br1andiam0nd/helper_hal/wiki/Lucky-Block) : your regular lucky block, with tricks and treats. 
 
 [Unlucky Block](https://github.com/Br1andiam0nd/helper_hal/wiki/Unlucky-block) : Don't build it unless you have a death wish, for it might be the last thing you ever break.
