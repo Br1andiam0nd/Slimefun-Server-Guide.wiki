@@ -1,1 +1,5 @@
-__[Back](https://github.com/Br1andiam0nd/helper_hal/wiki/simple-Machines)__ _ ...
+__[Back](https://github.com/Br1andiam0nd/helper_hal/wiki/simple-Machines)__
+
+![](https://camo.githubusercontent.com/4ed4b207c81d5929d2968f54bcd5d474cab2fd65/68747470733a2f2f692e6779617a6f2e636f6d2f62643332636238386330633165623562393966373834383739653937656366382e706e67)
+
+...
