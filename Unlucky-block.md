@@ -1,3 +1,3 @@
-![](https://media-curse.cursecdn.com/attachments/143/376/e9ac6ee1c326b507b9c6b6e554172275.png)
+These are the devils blocks, and completely bad. They are useless unless you want to do a challenge, or rename them as Very Lucky Blocks and give them to someone. They however, unlike most special lucky blocks, are cheap. They are crafted at the [enhanced crafting table]() And only need a lucky block, and four spider eyes, Placed above, below, right and left hand side of the lucky block, which should be placed in the middle of the grid. Take extreme cautions when breaking it because you can get things like Slimey, the unbeatable slime, and The Reaper, Who has a big bite for being half invisible. just don't make it because of the loot, because you won't get, you will just get danger and a death wish.
 
-...
+![](https://media-curse.cursecdn.com/attachments/143/376/e9ac6ee1c326b507b9c6b6e554172275.png)
