@@ -8,7 +8,7 @@ I hope that anyone reading this is looking for a way to learn about the Slimefun
 
 [Simple Machines](https://github.com/Br1andiam0nd/helper_hal/wiki/simple-Machines) : Simple machines are, obviously, simple. You won't need many resources to make them and you'll want to make them early in the game.
 
-[Magic Gadgets](https://github.com/Br1andiam0nd/helper_hal/wiki/Magic-Gadgets) : Magic Gadgets are a wild diversity of weapons that can do special attacks but are expensive and are usually made at the Magic Workbench.
+[Magical Gadgets](https://github.com/Br1andiam0nd/helper_hal/wiki/Magical-Gadgets) : Magic Gadgets are a wild diversity of weapons that can do special attacks but are expensive and are usually made at the Magic Workbench.
 
 [Lucky Blocks](https://github.com/Br1andiam0nd/helper_hal/wiki/Lucky-Blocks) : These crazy little blocks have random drops and they are awarded by completing achievements.
 
