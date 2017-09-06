@@ -1,6 +1,5 @@
 __[Back](https://github.com/Br1andiam0nd/helper_hal/wiki)__ 
 
-![](https://media-curse.cursecdn.com/attachments/167/931/ce2a4ccbb38ffc5092221bff9b78db6f.png)
 
 [Lucky Block](https://github.com/Br1andiam0nd/helper_hal/wiki/Lucky-Block) : your regular lucky block, with tricks and treats. 
 
@@ -9,3 +8,5 @@ __[Back](https://github.com/Br1andiam0nd/helper_hal/wiki)__
 [Very Lucky Block](https://github.com/Br1andiam0nd/helper_hal/wiki/Very-Lucky-Block) : your standard lucky block with no tricks, but it's very expensive.
 
 [Pandora's Box](https://github.com/Br1andiam0nd/helper_hal/wiki/Pandora's-Box) : this is the craziest lucky block, it's either super good or super bad.
+
+![](https://media-curse.cursecdn.com/attachments/167/931/ce2a4ccbb38ffc5092221bff9b78db6f.png)
