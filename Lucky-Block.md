@@ -3,3 +3,5 @@ __[Back](https://github.com/Br1andiam0nd/helper_hal/wiki/Lucky-Blocks)__
 a helpful thing to do is remember to open it near your home, but not on it, so you can do /home for a quick getaway. and also remember that if mobs come after you, build a nerd pole so they can't hit you.
 
 ![](2017-09-06_17.15.20.png)
+
+![](file:///Users/Furrystone/Downloads/2017-09-06_17.15.20.png.html)
