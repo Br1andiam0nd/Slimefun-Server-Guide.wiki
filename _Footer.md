@@ -2,7 +2,7 @@
 
 __ Br1andiam0nd __
 
-![](http://www.minecraftskins.com/thumbnails/green-dino-boy-11337656.png)
+![](http://www.minecraftskins.com/3D/bigcombine/skin_201509130915469192both.png)
 
 __ mcsoccerbiz __
 
