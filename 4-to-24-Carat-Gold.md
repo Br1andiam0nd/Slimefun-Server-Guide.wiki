@@ -1,5 +1,5 @@
 __[Back](https://github.com/Br1andiam0nd/helper_hal/wiki/ingots)__
 
-![](https://minecraft.gamepedia.com/media/minecraft.gamepedia.com/2/22/Gold_Ingot.png)
-
 This is your modded gold, and where all your gold is. This is a very costly ingot, however it is used very wildly by such things as the very lucky block, and much else. However to create it you need gold dust., which is gotten from the _[ore crusher](https://github.com/Br1andiam0nd/helper_hal/wiki/Ore-Crusher)_. It is best to keep some gold ore though when you mine, because to make gold dust, you get one gold dust for one golden ingot, but you get twice as much gold dust from gold ore. Then to make 4 carat gold you must put a single gold dust inside a smeltery and you have a 4-carat gold ingot, and to get it to 6 carat, 8 carat and more you would just have to use one more gold dust in the _[smeltery](https://github.com/Br1andiam0nd/helper_hal/wiki/Smeltery)_. So you would have to use 6 gold ore blocks and have gold dust left over to make a 24 carat gold ingot, or you could use 11 gold ingots to make the same thing. But be warned, this will deplete your gold real fast.
+
+![](https://minecraft.gamepedia.com/media/minecraft.gamepedia.com/2/22/Gold_Ingot.png)
