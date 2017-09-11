@@ -1,10 +1,14 @@
                 __ [Wiki Editors] __
 
-__ Br1andiam0nd __
+Br1andiam0nd
 
-![](http://www.minecraftskins.com/3D/bigcombine/skin_201509130915469192both.png)
+![](https://minecraftskinstealer.com/face.php?u=Br1anDiam0nd)
 
-__ mcsoccerbiz __
+_mcsoccerbiz_
 
-![](http://www.minecraftskins.com/3D/bigcombine/skin_20150321015408197713both.png)
+![](https://minecraftskinstealer.com/face.php?u=_mcsoccerbiz_)
+
+ultraMLG1108
+
+![](https://minecraftskinstealer.com/face.php?u=ultraMLG1108)
 
