@@ -1,6 +1,6 @@
                 __ [Wiki Editors] __
 
-Br1andiam0nd
+Br1anDiam0nd
 
 ![](https://minecraftskinstealer.com/face.php?u=Br1anDiam0nd)
 
