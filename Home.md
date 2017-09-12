@@ -1,4 +1,4 @@
-                                     _Slimefun Wiki_
+                                     Slimefun Wiki
 
 ![Slimefun Mod](https://i.ytimg.com/vi/m4BJINzkWUg/maxresdefault.jpg)                                
      
