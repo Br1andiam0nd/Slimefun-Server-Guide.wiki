@@ -6,7 +6,7 @@
 
 ![](https://minecraftskinstealer.com/face.php?u=Br1anDiam0nd)
 
-\_mcsoccerbiz\_
+&#x1F535; \_mcsoccerbiz\_ &#x1F535;
 
 ![](https://minecraftskinstealer.com/face.php?u=_mcsoccerbiz_)
 
