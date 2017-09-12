@@ -4,7 +4,7 @@
 
 # &#x1F534; Br1anDiam0nd &#x1F534;
 
-# ![](https://minecraftskinstealer.com/face.php?u=Br1anDiam0nd | width=100)
+# ![](https://minecraftskinstealer.com/face.php?u=Br1anDiam0nd = 250x250)
 
 ## &#x1F535; \_mcsoccerbiz\_ &#x1F535;
 
