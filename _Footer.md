@@ -1,4 +1,4 @@
-                __ [Wiki Editors] __
+                __Wiki Editors__
 
 Br1anDiam0nd
 
