@@ -2,7 +2,7 @@
 ***
                  Wiki Editors
 
-Br1anDiam0nd
+&#x1F34E; Br1anDiam0nd
 
 ![](https://minecraftskinstealer.com/face.php?u=Br1anDiam0nd)
 
