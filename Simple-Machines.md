@@ -2,7 +2,7 @@ __[Back](https://github.com/Br1andiam0nd/helper_hal/wiki)__
 
 ![](https://orig03.deviantart.net/478c/f/2013/269/2/a/_1080p__minecraft_dispenser_wallpaper_by_iwithered-d6o2yr7.png)
 
-[Enhanced Crafting Table](https://github.com/Br1andiam0nd/helper_hal/wiki/enhanced-crafting-table) : it is your main crafting table and used in a good portion of your recipes. Never lose it and keep using it.
+[Enhanced Crafting Table](https://github.com/Br1andiam0nd/helper_hal/wiki/enhanced-crafting-table) : It is your main crafting table and used in a good portion of your recipes. Never lose it and keep using it.
 
 [Armor Forge](https://github.com/Br1andiam0nd/helper_hal/wiki/Armor-Forge) : This is where you get all your protection by crafting the toughest armor.
 
