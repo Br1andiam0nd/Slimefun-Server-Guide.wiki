@@ -10,6 +10,8 @@ I hope that anyone reading this is looking for a way to learn about the Slimefun
 
 [Magical Gadgets](https://github.com/Br1andiam0nd/helper_hal/wiki/Magical-Gadgets) : Magic Gadgets are a wild diversity of weapons that can do special attacks but are expensive and are usually made at the Magic Workbench.
 
+[Magical Items](https://github.com/Br1andiam0nd/helper_hal/wiki/Magical-Items) : These are your everyday, top of the line runes and special powder, wait thats not everyday?!
+
 [Lucky Blocks](https://github.com/Br1andiam0nd/helper_hal/wiki/Lucky-Blocks) : These crazy little blocks have random drops and they are awarded by completing achievements.
 
 [Items](https://github.com/Br1andiam0nd/helper_hal/wiki/items) : Items are necessary in making other items. You want to get an early start on obtaining most of these but they can be expensive.
