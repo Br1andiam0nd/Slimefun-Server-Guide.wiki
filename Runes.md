@@ -1,3 +1,5 @@
+__[Back](https://github.com/Br1andiam0nd/Slimefun-server-Guide/wiki/Magical-Items)__
+
 [Rune of Air](https://github.com/Br1andiam0nd/Slimefun-server-Guide/wiki/Rune-of-air) : This will need some tears and sweet but is useful for magical speed weapons.
 
 [Rune of Fire](https://github.com/Br1andiam0nd/Slimefun-server-Guide/wiki/Rune-of-fire) : This will require a trip to the nether but it is always the _Hot Topic_. (_Heh, Heh_)
