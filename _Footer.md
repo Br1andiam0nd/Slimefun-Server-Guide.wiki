@@ -12,7 +12,8 @@
 
 ## &#x1F535; ultraMLG1108 &#x1F535;
 
-## ![](https://minecraftskinstealer.com/face.php?u=ultraMLG1108)
+<img src="https://minecraftskinstealer.com/face.php?u=ultraMLG1108" data-canonical-src="https://minecraftskinstealer.com/face.php?u=ultraMLG1108" width="55" height="55" />
+
 
 ### &#x1F315; Mortem\_ &#x1F315;
 
