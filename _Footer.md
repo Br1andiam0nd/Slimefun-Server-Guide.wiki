@@ -8,7 +8,7 @@
 
 ## &#x1F535; \_mcsoccerbiz\_ &#x1F535;
 
-![](https://minecraftskinstealer.com/face.php?u=_mcsoccerbiz_)
+<img src="https://minecraftskinstealer.com/face.php?u=_mcsoccerbiz_" data-canonical-src="https://minecraftskinstealer.com/face.php?u=_mcsoccerbiz_" width="60" height="60" />
 
 ## &#x1F535; ultraMLG1108 &#x1F535;
 
