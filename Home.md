@@ -1,4 +1,4 @@
-#                                       &#x1F3AF; Slimefun Wiki &#x1F3AF;
+# #x1F3AF; Slimefun Wiki &#x1F3AF;
 
 ![Slimefun Mod](https://i.ytimg.com/vi/m4BJINzkWUg/maxresdefault.jpg)                                
      
