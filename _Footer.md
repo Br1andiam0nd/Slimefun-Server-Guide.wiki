@@ -14,5 +14,5 @@
 
 ## ![](https://minecraftskinstealer.com/face.php?u=ultraMLG1108)
 
-### 1F315 Mortem\_ 1F315
+### &#x1F315; Mortem\_ &#x1F315;
 ![](https://www.minecraftskinstealer.com/face.php?u=Mortem_)
