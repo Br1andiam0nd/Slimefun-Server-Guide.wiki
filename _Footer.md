@@ -15,4 +15,9 @@
 ## ![](https://minecraftskinstealer.com/face.php?u=ultraMLG1108)
 
 ### &#x1F315; Mortem\_ &#x1F315;
+
 ![](https://www.minecraftskinstealer.com/face.php?u=Mortem_)
+
+### &#x1F315; Nightmare\_Shadow &#x1F315;
+
+![](https://minecraftskinstealer.com/face.php?u=Nightmare_Shadow)
