@@ -16,8 +16,8 @@
 
 ### &#x1F315; Mortem\_ &#x1F315;
 
-![](https://www.minecraftskinstealer.com/face.php?u=Mortem_)
+<img src="https://www.minecraftskinstealer.com/face.php?u=Mortem_" data-canonical-src="https://www.minecraftskinstealer.com/face.php?u=Mortem_" width="25" height="25" />
 
 ### &#x1F315; Nightmare\_Shadow &#x1F315;
 
-![](https://minecraftskinstealer.com/face.php?u=Nightmare_Shadow)
+<img src="https://minecraftskinstealer.com/face.php?u=Nightmare_Shadow" data-canonical-src="https://minecraftskinstealer.com/face.php?u=Nightmare_Shadow" width="25" height="25" />
