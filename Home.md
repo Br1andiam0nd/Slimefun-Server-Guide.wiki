@@ -4,6 +4,8 @@
      
 I hope that anyone reading this is looking for a way to learn about the Slimefun mod and improve at creating armor and other items included in this interesting mod. If you have any questions be sure to ask me in the [issues](https://github.com/Br1andiam0nd/helper_hal/issues). I hope that if any of you want to do a modded survival series and want to know a bit more about the Slimefun mod then this wiki will help you become a master survivor! 
 
+# **Make sure to star the wiki!**
+
 [Download](https://dev.bukkit.org/projects/slimefun): Download the Slimefun Bukkit/Spigot plugin! No client or server mods required!
 
 [Armor](https://github.com/Br1andiam0nd/helper_hal/wiki/armor): it has many different armor types like Cactus Armor with Thorns III or Gilded Armor with Protection VIII.
