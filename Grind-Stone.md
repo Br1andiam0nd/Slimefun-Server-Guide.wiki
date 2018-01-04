@@ -1,4 +1,4 @@
-__[Back](https://github.com/Br1andiam0nd/helper_hal/wiki/simple-Machines)__ The Grind stone is one of the simplest machines to make, but really helps out in you gaming experience. it only takes 6 levels to unlock and to make it only needs a dispenser and a fence.
+__[Back](https://github.com/Br1andiam0nd/helper_hal/wiki/simple-Machines)__ The Grind stone is one of the simplest machines to make, but really helps out in you gaming experience. it only takes 6 levels to unlock and to make it only needs a dispenser and a fence. it is used to make bones into more bone meal, blaze rods into more blaze powder
 
 
 
